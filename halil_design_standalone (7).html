@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halil - Profesyonel WordPress Hizmetleri - 8+ Yıllık Tecrübe</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fef3e2;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(to bottom, #fef3e2, #fde8cc);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .logo-circle {
+            width: 80px;
+            height: 80px;
+            background-color: transparent;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+            margin: 0 auto 20px;
+            overflow: hidden;
+        }
+
+        .logo-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: #ff7a00;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .hero h2 {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            color: #666;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: #ff7a00;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #e56a00;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: #ff7a00;
+            border: 2px solid #ff7a00;
+        }
+
+        .btn-outline:hover {
+            background-color: #fff5f0;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 60px 20px;
+        }
+
+        section:nth-child(odd) {
+            background-color: #fef3e2;
+        }
+
+        section:nth-child(even) {
+            background-color: white;
+        }
+
+        .section-icon {
+            width: 50px;
+            height: 50px;
+            background-color: #ff7a00;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0 auto 20px;
+        }
+
+        .section-title {
+            font-size: 32px;
+            color: #ff7a00;
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: bold;
+        }
+
+        /* Grid Layouts */
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        /* Card Styles */
+        .card {
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-light {
+            background-color: #fffbf5;
+            border-color: #ffe4cc;
+        }
+
+        .card-gray {
+            background-color: #f5f5f5;
+            border-color: #e0e0e0;
+        }
+
+        .card-icon {
+            width: 40px;
+            height: 40px;
+            background-color: #ff7a00;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin: 0 auto 15px;
+        }
+
+        .card-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #ff7a00;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .card-text {
+            font-size: 14px;
+            color: #666;
+            text-align: center;
+        }
+
+        .card-image {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background-color: #e8e8e8;
+            border-radius: 4px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 12px;
+            text-align: center;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 4px;
+        }
+
+        .card-link {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.3s ease;
+        }
+
+        .card-link:hover {
+            transform: scale(1.02);
+        }
+
+        .card-url {
+            font-size: 11px;
+            color: #ff7a00;
+            margin-top: 8px;
+            word-break: break-all;
+            font-weight: 500;
+        }
+
+        /* Package Cards */
+        .package-card {
+            overflow: hidden;
+            border: none;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .package-header {
+            background-color: #ff7a00;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .package-header h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .package-body {
+            padding: 20px;
+        }
+
+        .package-features {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .package-features li {
+            padding: 8px 0;
+            font-size: 13px;
+            color: #666;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .package-features li:before {
+            content: "✓ ";
+            color: #ff7a00;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .package-price {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff7a00;
+            margin-bottom: 15px;
+            border-top: 1px solid #f0f0f0;
+            padding-top: 15px;
+        }
+
+        .package-card .btn {
+            width: 100%;
+        }
+
+        /* Info Section */
+        .info-card {
+            padding: 20px;
+            background-color: #fffbf5;
+            border: 1px solid #ffe4cc;
+            border-radius: 8px;
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+
+        .info-icon {
+            width: 35px;
+            height: 35px;
+            background-color: #ff7a00;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .info-content h3 {
+            font-size: 14px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .info-content p {
+            font-size: 12px;
+            color: #666;
+        }
+
+        .info-content .more {
+            color: #ff7a00;
+            font-weight: bold;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            text-align: center;
+        }
+
+        .phone-box {
+            background-color: #f5f5f5;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .phone-box .phone-number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .phone-icon {
+            width: 30px;
+            height: 30px;
+            background-color: #ff7a00;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .contact-btn {
+            width: 100%;
+            max-width: 500px;
+            padding: 20px;
+            font-size: 16px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #ff7a00;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        footer h3 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        footer p {
+            font-size: 13px;
+            opacity: 0.9;
+        }
+
+        /* Dark Mode */
+        body.dark-mode {
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+        }
+
+        body.dark-mode .hero {
+            background: linear-gradient(to bottom, #1a1a1a, #2a2a2a);
+        }
+
+        body.dark-mode .hero h2 {
+            color: #e0e0e0;
+        }
+
+        body.dark-mode .hero p {
+            color: #b0b0b0;
+        }
+
+        body.dark-mode section:nth-child(odd) {
+            background-color: #1a1a1a;
+        }
+
+        body.dark-mode section:nth-child(even) {
+            background-color: #2a2a2a;
+        }
+
+        body.dark-mode .card {
+            background-color: #2a2a2a;
+            border-color: #444;
+        }
+
+        body.dark-mode .card-light {
+            background-color: #2a2a2a;
+            border-color: #444;
+        }
+
+        body.dark-mode .card-gray {
+            background-color: #333;
+            border-color: #444;
+        }
+
+        body.dark-mode .info-card {
+            background-color: #2a2a2a;
+            border-color: #444;
+        }
+
+        body.dark-mode .info-content h3 {
+            color: #e0e0e0;
+        }
+
+        body.dark-mode .info-content p {
+            color: #b0b0b0;
+        }
+
+        body.dark-mode .phone-box {
+            background-color: #2a2a2a;
+            border-color: #444;
+        }
+
+        body.dark-mode .phone-box .phone-number {
+            color: #e0e0e0;
+        }
+
+        body.dark-mode .package-features li {
+            color: #b0b0b0;
+            border-color: #444;
+        }
+
+        body.dark-mode .card-text {
+            color: #b0b0b0;
+        }
+
+        body.dark-mode p {
+            color: #b0b0b0;
+        }
+
+        .theme-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #ff7a00;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            cursor: pointer;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .theme-toggle:hover {
+            background-color: #e56a00;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero h2 {
+                font-size: 16px;
+            }
+
+            .section-title {
+                font-size: 24px;
+            }
+
+            .grid-4 {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            }
+
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+
+            .button-group {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #999;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+
+        .divider {
+            border-top: 2px solid #ff7a00;
+            margin: 15px 0;
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">🌙</button>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="logo-circle">
+            <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663085446099/DZGiQvQvImVdYwdY.jpg" alt="HALİL Logo">
+        </div>
+            <h1>HALİL</h1>
+            <h2>PROFESYONEL WORDPRESS HİZMETLERİ</h2>
+            <p>Konu Açık/Koyu Tema Özelliklidir <br> “+50’den fazla sektör tecrübesi, hızlı teslimat, kusursuz kurulum ve her zaman ulaşabileceğiniz profesyonel destek ile WordPress sitelerinizi anahtar teslim şekilde hazırlıyorum.”<br> “WordPress’te hata değil, çözüm üretirim. % 100 memnuniyet garantisi.” <br> <b> !!! NOT: FİYATLAR GEÇİCİ BİR SÜRE İÇİN SADECE R10 ÜYELERİNE ÖZELDİR !!! </p>
+            <div class="button-group">
+                <button class="btn btn-primary">+500 Web Site Tasarımı</button>
+                <button class="btn btn-outline">+3000 Sorun Çözümü</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Referanslar Section -->
+    <section>
+        <div class="container">
+            <div class="section-icon">✓</div>
+            <h2 class="section-title">Referanslarımız</h2>
+            <p style="text-align: center; color: #666; margin-bottom: 40px; max-width: 800px; margin-left: auto; margin-right: auto; font-size: 16px; line-height: 1.8;">
+                Aşağıdaki referanslarım bugüne kadar yaptığım sitelerin bir kısmıdır. Onlarca farklı sektör için çalışmış olup tamamı müşterilerimin istekleri doğrultusunda şekillenmiştir. Tamamı anahtar teslim tarafımdan yapılmıştır. Referans linkleri ve daha fazla referans için lütfen iletişime geçiniz
+            </p>
+            
+            <!-- KURUMSAL/BLOG/HABER -->
+            <h3 style="font-size: 24px; color: #ff7a00; text-align: center; margin-bottom: 30px; font-weight: bold;">KURUMSAL / BLOG / HABER</h3>
+            <div class="grid-4">
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler/main/aboutephesus.png" alt="About Ephesus">
+                        </div>
+                        <div class="card-title">About Ephesus</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler/main/aksehircinarkamera.png" alt="Akşehir Çınar Kamera">
+                        </div>
+                        <div class="card-title">Akşehir Çınar Kamera</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler/main/aysegulmut.png" alt="Ayşegül Müt">
+                        </div>
+                        <div class="card-title">Ayşegül Mut</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler/main/demirayisg.png" alt="Demir Ayış G">
+                        </div>
+                        <div class="card-title">Demiray İSG</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler/main/dmmlojistik.png" alt="DMM Lojistik">
+                        </div>
+                        <div class="card-title">DMM Lojistik</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler/main/ledaajans.png" alt="Leda Ajans">
+                        </div>
+                        <div class="card-title">Leda Ajans</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler/main/puresourcetr.png" alt="Pure Source TR">
+                        </div>
+                        <div class="card-title">Pure Source TR</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler/main/senkayataksi.png" alt="Senka Taksi">
+                        </div>
+                        <div class="card-title">Senkaya Taksi</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler/main/yilanlikayahafriyat.png" alt="Yılanlı Kaya Hafriyat">
+                        </div>
+                        <div class="card-title">Yılanlıkaya Hafriyat</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler/main/tiliamedikal.png" alt="Tilia Medikal">
+                        </div>
+                        <div class="card-title">Tilia Medikal</div>
+                    </a>
+                </div>
+            </div>
+            <p class="section-subtitle">Müşteri memnuniyeti bizim önceliğimiz - Kaliteli çalışmalar ve güvenilir hizmet</p>
+            
+            <!-- E-TİCARET -->
+            <h3 style="font-size: 24px; color: #ff7a00; text-align: center; margin: 50px 0 30px 0; font-weight: bold;">E-TİCARET</h3>
+            <div class="grid-4">
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler-2/main/yixjewelry.png" alt="Yix Jewelry">
+                        </div>
+                        <div class="card-title">Yix Jewelry</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler-2/main/bicakhanesi.png" alt="Bıçak Hanesi">
+                        </div>
+                        <div class="card-title">Bıçak Hanesi</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler-2/main/payidarbicak.png" alt="Payıdar Bıçak">
+                        </div>
+                        <div class="card-title">Payıdar Bıçak</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler-2/main/seytin.png" alt="Seytin">
+                        </div>
+                        <div class="card-title">Seytin</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler-2/main/develibicakdunyasi.png" alt="Develi Bıçak Dünyası">
+                        </div>
+                        <div class="card-title">Develi Bıçak Dünyası</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler-2/main/evasilvera.png" alt="Eva Silvera">
+                        </div>
+                        <div class="card-title">Eva Silvera</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler-2/main/eniyikombiler.png" alt="En İyi Kombiler">
+                        </div>
+                        <div class="card-title">En İyi Kombiler</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler-2/main/sphandcraft.png" alt="SP Handcraft">
+                        </div>
+                        <div class="card-title">SP Handcraft</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler-2/main/kombicetinkaya.png" alt="Saray Mobilya Home">
+                        </div>
+                        <div class="card-title">Saray Mobilya Home</div>
+                    </a>
+                </div>
+                <div class="card card-light">
+                    <a href="https://wa.me/905550176270" target="_blank" class="card-link">
+                        <div class="card-image">
+                            <img src="https://raw.githubusercontent.com/halilevren/referans-resimler-2/main/pecron.png" alt="Pecron">
+                        </div>
+                        <div class="card-title">Pecron</div>
+                    </a>
+                </div>
+            </div>
+            <p class="section-subtitle">Müşteri memnuniyeti bizim önceliğimiz - Kaliteli çalışmalar ve güvenilir hizmet</p>
+        </div>
+    </section>
+
+    <!-- Neden Bizi Tercih Etmelisiniz Section -->
+    <section>
+        <div class="container">
+            <div class="section-icon">?</div>
+            <h2 class="section-title">Neden Bizi Tercih Etmelisiniz?</h2>
+            <div class="grid-3">
+                <div class="card card-gray">
+                    <div class="card-icon">1</div>
+                    <div class="card-title">Kaliteli Hizmet</div>
+                    <div class="card-text">Profesyonel ekibimiz en iyi hizmeti sunmak için çalışır</div>
+                    <div class="divider"></div>
+                    <div style="text-align: center; color: #ff7a00; font-weight: bold; font-size: 12px;">Daha Fazla Bilgi</div>
+                </div>
+                <div class="card card-gray">
+                    <div class="card-icon">2</div>
+                    <div class="card-title">Hızlı Teslimat</div>
+                    <div class="card-text">Zamanında ve kaliteli projeler teslim etmek bizim taahhüdümüz</div>
+                    <div class="divider"></div>
+                    <div style="text-align: center; color: #ff7a00; font-weight: bold; font-size: 12px;">Daha Fazla Bilgi</div>
+                </div>
+                <div class="card card-gray">
+                    <div class="card-icon">3</div>
+                    <div class="card-title">Her Zaman Destek</div>
+                    <div class="card-text">Müşteri desteğimiz her zaman sizin yanınızda olmak için hazır</div>
+                    <div class="divider"></div>
+                    <div style="text-align: center; color: #ff7a00; font-weight: bold; font-size: 12px;">Daha Fazla Bilgi</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Anahtar Teslim Paketlerimiz Section -->
+    <section>
+        <div class="container">
+            <div class="section-icon">📦</div>
+            <h2 class="section-title">Anahtar Teslim Paketlerimiz</h2>
+            <div class="grid-3">
+                <div class="card package-card">
+                    <div class="package-header">
+                        <div class="card-icon" style="margin: 0 auto 10px;">1</div>
+                        <h3>Blog</h3>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li>WordPress Kurulumu</li>
+                            <li>Özelleştirilmiş Tema Seçimi</li>
+                            <li>Temayı Özelleştirme</li>
+                            <li>Sayfalar Oluşturma</li>
+                            <li>Örnek Blog Gönderisi Oluşturma</li>
+                            <li>Görsel ve Medya İçeriği</li>
+                            <li>SEO Ayarları</li>
+                            <li>Mobil Uyumluluk (Responsive Tasarım)</li>
+                            <li>Hız ve Performans İyileştirmeleri</li>
+                            <li>Güvenlik</li>
+                            <li>Telif Hakkı ve Hukuki Uyarılar Yazıları</li>
+                            <li>Search Console Kaydı</li>
+                            <li>Google Analytics Kaydı</li>
+                            <li>Eğitim ve Destek Sağlama</li>
+                        </ul>
+                        <div class="package-price">750₺'den başlayan fiyatlarla</div>
+                        <a href="https://wa.me/905550176270" target="_blank" style="text-decoration: none;"><button class="btn btn-primary">Paket Seç</button></a>
+                    </div>
+                </div>
+
+                <div class="card package-card">
+                    <div class="package-header">
+                        <div class="card-icon" style="margin: 0 auto 10px;">2</div>
+                        <h3>Kurumsal</h3>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li>WordPress Kurulumu</li>
+                            <li>Tema Seçimi ve Özelleştirme</li>
+                            <li>Sayfa Oluşturma</li>
+                            <li>İçerik Yönetimi</li>
+                            <li>Galeri ve Portföy</li>
+                            <li>İletişim Formu</li>
+                            <li>Blog Entegrasyonu</li>
+                            <li>Ürün ve Hizmet Tanıtımı</li>
+                            <li>Mobil Uyumlu Responsive Tasarım</li>
+                            <li>SEO Ayarları</li>
+                            <li>Hız ve Performans İyileştirmeleri</li>
+                            <li>Güvenlik</li>
+                            <li>E-posta Hesapları</li>
+                            <li>Telif Hakkı ve Hukuki Uyarılar</li>
+                            <li>WhatsApp İletişim</li>
+                            <li>Sosyal Medya Linkleri</li>
+                            <li>Search Console Kaydı</li>
+                            <li>Google Analytics Kaydı</li>
+                        </ul>
+                        <div class="package-price">2000₺'den başlayan fiyatlarla</div>
+                        <a href="https://wa.me/905550176270" target="_blank" style="text-decoration: none;"><button class="btn btn-primary">Paket Seç</button></a>
+                    </div>
+                </div>
+
+                <div class="card package-card">
+                    <div class="package-header">
+                        <div class="card-icon" style="margin: 0 auto 10px;">3</div>
+                        <h3>E-Ticaret</h3>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li>WordPress Kurulumu</li>
+                            <li>E-Ticaret Teması Seçimi</li>
+                            <li>WooCommerce Eklentisi Kurulumu</li>
+                            <li>Ürün Yönetimi</li>
+                            <li>Sanal Pos Entegrasyonu (Tüm Bankalar, PayTR, iyzico v.b.)</li>
+                            <li>Sepet ve Sipariş Yönetimi</li>
+                            <li>Müşteri Hesapları</li>
+                            <li>SSL Sertifikası Kurulumu</li>
+                            <li>Mobil Uyumlu Responsive Tasarım</li>
+                            <li>Hız ve Performans İyileştirmeleri</li>
+                            <li>Güvenlik</li>
+                            <li>WhatsApp İletişim</li>
+                            <li>İletişim Formları</li>
+                            <li>Search Console Kaydı</li>
+                            <li>Google Analytics Kaydı</li>
+                        </ul>
+                        <div class="package-price">4000₺'den başlayan fiyatlarla</div>
+                        <a href="https://wa.me/905550176270" target="_blank" style="text-decoration: none;"><button class="btn btn-primary">Paket Seç</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ek Hizmetler Section -->
+    <section>
+        <div class="container">
+            <div class="section-icon">⚡</div>
+            <h2 class="section-title">Ek Hizmetler</h2>
+            <div class="grid-2">
+                <div class="info-card">
+                    <div class="info-icon">🌐</div>
+                    <div class="info-content">
+                        <h3>Site Taşıma</h3>
+                        <p style="font-weight: bold; color: #ff7a00;">250₺</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🔧</div>
+                    <div class="info-content">
+                        <h3>Hata Düzeltme</h3>
+                        <p style="font-weight: bold; color: #ff7a00;">250₺'den başlayan fiyatlarla</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">⚙️</div>
+                    <div class="info-content">
+                        <h3>Özel Eklenti Yazılımı</h3>
+                        <p style="font-weight: bold; color: #ff7a00;">1000₺'den başlayan fiyatlarla</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📦</div>
+                    <div class="info-content">
+                        <h3>XML ile Toplu Ürün Yükleme</h3>
+                        <p style="font-weight: bold; color: #ff7a00;">500₺'den başlayan fiyatlarla</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📄</div>
+                    <div class="info-content">
+                        <h3>XML Çıktı İstenilen Formatta</h3>
+                        <p style="font-weight: bold; color: #ff7a00;">750₺'den başlayan fiyatlarla</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🌍</div>
+                    <div class="info-content">
+                        <h3>Çoklu Dile Ekleme</h3>
+                        <p style="font-weight: bold; color: #ff7a00;">1000₺'den başlayan fiyatlarla</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🔍</div>
+                    <div class="info-content">
+                        <h3>İç SEO Ayarları</h3>
+                        <p style="font-weight: bold; color: #ff7a00;">750₺</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🛡️</div>
+                    <div class="info-content">
+                        <h3>Virüs Temizleme ve Güvenlik Önlemleri</h3>
+                        <p style="font-weight: bold; color: #ff7a00;">1000₺'den başlayan fiyatlarla</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bilgilendirmeler Section -->
+    <section>
+        <div class="container">
+            <div class="section-icon">ℹ️</div>
+            <h2 class="section-title">Bilgilendirmeler</h2>
+            <div class="grid-2">
+                <div class="info-card">
+                    <div class="info-icon">1</div>
+                    <div class="info-content">
+                        <h3>Fiyatlar Sadece R10 Üyeleri İçin Geçerlidir</h3>
+                        <p>Belirtilen tüm fiyatlar R10 platformu üyeleri için geçerlidir. Özel fiyatlandırma için lütfen iletişime geçiniz.</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">2</div>
+                    <div class="info-content">
+                        <h3>Ödeme Sistemi</h3>
+                        <p>Tüm hizmetlerde her iki tarafın da güvenliği için ödemenin yarısı önden alınmakta, kalanı işin tamamen tesliminde alınmaktadır.</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">3</div>
+                    <div class="info-content">
+                        <h3>Hosting ve Alan Adı</h3>
+                        <p>Hosting ve alan adı tarafınızdan alınır. Teknik destek ve yönetim konularında size yardımcı olacağız.</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">4</div>
+                    <div class="info-content">
+                        <h3>İş Öncesi Detaylı Bilgilendirme</h3>
+                        <p>İş öncesi detaylı bilgilendirme gerçekleştirilir. Tüm detaylar hakkında önceden konuşarak işe başlarız.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="section-icon">📞</div>
+            <h2 class="section-title">İletişim Bilgileri</h2>
+            <div class="phone-box">
+                <a href="https://wa.me/905550176270" target="_blank" style="text-decoration: none;">
+                    <div class="phone-number" style="cursor: pointer;">
+                        <span class="phone-icon">📞</span>
+                        0555 017 62 70
+                    </div>
+                </a>
+            </div>
+            <button class="btn btn-primary contact-btn" onclick="window.location.href='https://wa.me/905550176270';">WhatsApp İletişim</button>
+            <p style="margin-top: 20px; color: #666; text-align: center; font-size: 14px;">Dilerseniz <a href="tel:05550176270" style="color: #ff7a00; text-decoration: none; font-weight: bold;">0555 017 62 70</a> numarasından arayabilir veya <a href="https://wa.me/905550176270" target="_blank" style="color: #ff7a00; text-decoration: none; font-weight: bold;">WhatsApp</a> ile ulaşabilirsiniz.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h3>Halil - Profesyonel WordPress Hizmetleri</h3>
+        
+        </div>
+    </footer>
+    <script>
+        // Dark Mode Toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const body = document.body;
+
+        // Check for saved theme preference or default to light mode
+        const currentTheme = localStorage.getItem('theme') || 'light';
+        if (currentTheme === 'dark') {
+            body.classList.add('dark-mode');
+            themeToggle.textContent = '☀️';
+        }
+
+        function toggleTheme() {
+            body.classList.toggle('dark-mode');
+            const isDarkMode = body.classList.contains('dark-mode');
+            localStorage.setItem('theme', isDarkMode ? 'dark' : 'light');
+            themeToggle.textContent = isDarkMode ? '☀️' : '🌙';
+        }
+    </script>
+</body>
+</html>
